@@ -1,0 +1,6 @@
+-- Ду забона: тоҷикӣ + русӣ
+ALTER TABLE categories ADD COLUMN name_ru VARCHAR(100) DEFAULT NULL AFTER name;
+ALTER TABLE foods ADD COLUMN name_ru VARCHAR(150) DEFAULT NULL AFTER name;
+ALTER TABLE foods ADD COLUMN description_ru TEXT DEFAULT NULL AFTER description;
+ALTER TABLE foods ADD COLUMN badge_ru VARCHAR(50) DEFAULT NULL AFTER badge;
+ALTER TABLE gallery ADD COLUMN alt_text_ru VARCHAR(150) DEFAULT NULL AFTER alt_text;

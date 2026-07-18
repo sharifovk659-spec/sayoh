@@ -1,0 +1,2 @@
+-- Мигратсия 004: menu_items -> foods, reservations -> bookings
+-- Логикаи асосӣ дар database/install.php иҷро мешавад.

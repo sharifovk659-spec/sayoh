@@ -1,0 +1,30 @@
+# Local secrets — never commit
+includes/config.local.php
+.env
+.env.*
+
+# Uploads (user content)
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs / cache
+*.log
+tmp/
+cache/
+
+# Composer / Node (if added later)
+/vendor/
+/node_modules/
+composer.lock
+
+# Vercel
+.vercel
