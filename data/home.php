@@ -1,9 +1,7 @@
 <?php
 declare(strict_types=1);
 
-require __DIR__ . '/../includes/config.php';
-
-$catImages = require __DIR__ . '/../data/category_images.php';
+$catImages = require __DIR__ . '/category_images.php';
 
 return [
     'featured' => [

@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
 
+if (defined('SAYOH_CSRF_LOADED')) {
+    return;
+}
+define('SAYOH_CSRF_LOADED', true);
+
 function publicSessionStart(): void
 {
     if (session_status() === PHP_SESSION_ACTIVE) {

@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
 
+if (defined('SAYOH_SITE_DATA_LOADED')) {
+    return;
+}
+define('SAYOH_SITE_DATA_LOADED', true);
+
 function siteSetting(string $key, ?string $default = null): string
 {
     static $settings = null;

@@ -1,6 +1,11 @@
 <?php
 declare(strict_types=1);
 
+if (defined('SAYOH_LANG_LOADED')) {
+    return;
+}
+define('SAYOH_LANG_LOADED', true);
+
 function initLang(): void
 {
     $allowed = ['tj', 'ru'];
